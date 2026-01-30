@@ -1,0 +1,35 @@
+# Ralph
+ralph/.last-branch
+ralph/archive/
+ralph/prd.json
+ralph/progress.txt
+
+# Specflow - sample app dependencies
+specflow/sample\ apps/*/node_modules/
+specflow/demo/node_modules/
+
+# Project contracts (user creates these)
+docs/contracts/*.yml
+!docs/contracts/*.example.yml
+
+# Node
+node_modules/
+*.log
+
+# Test outputs
+test-results/
+playwright-report/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
